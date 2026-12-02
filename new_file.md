@@ -1,3 +1,8 @@
+---
+layout: default
+title: New Page
+---
+
 *Wow* __another file__
 *Italic*
 **Bold**
